@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!-- ===== EXTERNAL CSS ===== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!--===== INTERNAL CSS ===== -->
+<style>
+    body {
+        background-color: #f2f2f2;
+        font-family: vernada;
+        }
+
+        .internal-box {
+            background-color: lightyellow;
+            padding: 20px;
+            margin-top: 20px;
+            border: 2px dashed orange;
+        }
+        .internal text {
+            color: green;
+            font-size: 18px;
+            font-family: "times now roman";
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center; color:navy;">
+        demo 3 cara penulisan css
+    <h1>
+
+    <!-- ===== inline css ===== -->
+    <div style="background-color: lighthblue; padding: 20px; margin-top: 20px;">
+       <h2 style="color: red; font-size: 24px;">
+         inline CSS
+        </h2>
+        <p style="color: purpel; font-size: 16px;font-family: monospace;">
+            css ditulis langsung dalam tag html
+        </p>
+    </div>
+       
+         <!-- ===== internal css ===== -->
+        <div class="internal-box">
+        <h2>internal css</h2>
+        <p class="internal-text">
+         css ditulis didalam tag &lt;style&gt; pada bagian head
+         </p>
+    </div>
+
+         <!-- ===== external css ===== -->
+         <div class="external-box"cs>
+             <h2>external css</h2>
+             <p class="external text">
+                css ditulis di file terpisah (.css)
+            </p>
+    </div>
+    
+</body>
+</html>
