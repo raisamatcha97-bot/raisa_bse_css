@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    </head>
+    <body>
+
+     <style>
+        /* reset + best practice */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: arial, sans-serif;
+        }
+        
+        body {
+            background: #f2f2f2;
+            padding: 20px;
+            
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+
+        }
+
+        h2 {
+            margin: 20px 0 10px;
+
+        }
+
+        /* container */
+        .container {
+            background: #ffffff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border: 2px solid #ccc;
+
+        }
+
+        /* widtg & height */
+        .box {
+            width: 300px;
+            height: 150px;
+            background: lightblue;
+            border: 3px solid blue;
+            margin-bottom: 15px;
+        }
+
+        /* padding */
+        .padding-box {
+            background: lightgreen;
+            padding: 20px;
+            border: 3px solid green;
+            margin-bottom: 15px;
+            
+        }
+
+        /* margin */
+        .margin-box {
+            background: lightcoral;
+            padding: 10px;
+            margin: 20px;
+            border: 3px solid red;
+            
+        }
+
+        /* center dengan margin auto */
+        .center-box {
+        width: 300px;
+        background: lightyellow;
+        padding: 15px;
+        margin: 20px auto;
+        border:3px solid orange;
+        text-align: center;
+
+        }
+
+        /* content-box */
+        .content-box {
+            box-sizing: content-box;
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            background: #ddd;
+            margin-bottom: 15px;
+
+        }
+
+        /* border-box */
+        .border-box {
+            box-sizing: border-box;
+            width: 300px;
+            padding: 20px;
+            border: 5px solid black;
+            background: #bbb;
+        }
+
+
+      </style>
+</head>
+<body>
+
+    <h1>pertemuan 5 - box model css</h1>
+
+    <div class="container">
+        <h2>1. widht & height</h2>
+        <div class="box">content</div>
+    </div>
+
+    <div class-="container">
+        <h2>2. padding</h2>
+        <div class="margin-box">padding menambah ruang di dalam elemen</div>
+
+    </div>
+
+    <div class="container">
+        <h2>3. margin</h2>
+        <div class="margin-box">margin memberi jarak luar</div>
+    
+    </div>
+
+    <div class="container">
+        <h2>4. margin auto (center)</h2>
+        <div class="center-box">box center</div>
+    </div>
+
+    <div class="container">
+        <h2>5. box-sizing</h2>
+        <div class="content-box">content-box (lebih besar)</div>
+        <div class="border-box">border-box (tetap 300px)</div>
+    </div>
+
+</body>
+</html>
